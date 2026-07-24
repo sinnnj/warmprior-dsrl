@@ -1,0 +1,6 @@
+[submodule "stable-baselines3"]
+	path = stable-baselines3
+	url = https://github.com/sinnnj/warmprior-stable-baselines3.git
+[submodule "dppo"]
+	path = dppo
+	url = https://github.com/sinnnj/warmprior-dppo.git
